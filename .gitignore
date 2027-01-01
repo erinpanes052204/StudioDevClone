@@ -340,3 +340,6 @@ ASALocalRun/
 healthchecksdb
 /AssetStudioCLI/Properties/launchSettings.json
 /AssetStudioGUI/Properties/launchSettings.json
+# Keep the prebuilt native libraries the GUI build needs
+!AssetStudio.GUI/Libraries/x64/
+!AssetStudio.GUI/Libraries/x86/
